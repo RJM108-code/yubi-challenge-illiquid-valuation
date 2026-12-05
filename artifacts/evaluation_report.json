@@ -1,0 +1,332 @@
+{
+  "engine": "YubiVal Illiquid Asset Valuation & Uncertainty Calibration v1.0.0",
+  "latency_benchmarks": {
+    "fit_calibrate_ms": 2478.81,
+    "single_p50_ms": 2.509,
+    "single_p95_ms": 28.656,
+    "single_p99_ms": 40.272,
+    "batch_total_ms": 1324.9,
+    "batch_throughput_assets_per_sec": 135.9
+  },
+  "regimes": [
+    {
+      "n_samples": 180,
+      "regime_name": "normal",
+      "point_mae_bps": 39.07978784672407,
+      "point_rmse_bps": 67.78036650726327,
+      "point_mae_price": 1.4551671400405841,
+      "expected_calibration_error": 0.06088888888888886,
+      "crps_bps": 15.22526555306292,
+      "levels": [
+        {
+          "nominal_coverage": 0.5,
+          "empirical_coverage": 0.5722222222222222,
+          "coverage_gap": 0.07222222222222219,
+          "mean_width_bps": 77.37262428413455,
+          "median_width_bps": 48.97724730543467,
+          "mean_price_width": 2.9311806184314606,
+          "winkler_interval_score_bps": 120.94378670968285
+        },
+        {
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.9111111111111111,
+          "coverage_gap": 0.11111111111111105,
+          "mean_width_bps": 155.06793149646364,
+          "median_width_bps": 95.98779249236142,
+          "mean_price_width": 5.864584085625463,
+          "winkler_interval_score_bps": 168.16230353684688
+        },
+        {
+          "nominal_coverage": 0.9,
+          "empirical_coverage": 0.9777777777777777,
+          "coverage_gap": 0.07777777777777772,
+          "mean_width_bps": 195.39872958788126,
+          "median_width_bps": 120.75410873364777,
+          "mean_price_width": 7.3942732711437325,
+          "winkler_interval_score_bps": 201.2289860131642
+        },
+        {
+          "nominal_coverage": 0.95,
+          "empirical_coverage": 0.9833333333333333,
+          "coverage_gap": 0.033333333333333326,
+          "mean_width_bps": 223.0071970069114,
+          "median_width_bps": 140.36158947689324,
+          "mean_price_width": 8.453861976589154,
+          "winkler_interval_score_bps": 226.03637289025738
+        },
+        {
+          "nominal_coverage": 0.99,
+          "empirical_coverage": 1.0,
+          "coverage_gap": 0.010000000000000009,
+          "mean_width_bps": 286.9061928927932,
+          "median_width_bps": 181.42432232865767,
+          "mean_price_width": 10.887029832453212,
+          "winkler_interval_score_bps": 286.9061928927932
+        }
+      ],
+      "stratified_90_coverage": {
+        "tier_1_liquid": 0.96875,
+        "tier_2_semi_liquid": 0.9743589743589743,
+        "tier_3_illiquid": 0.9814814814814815,
+        "tier_4_distressed_stale": 1.0
+      },
+      "fit_time_ms": 2478.81,
+      "sanitized_audit_flag_count": 1
+    },
+    {
+      "n_samples": 180,
+      "regime_name": "credit_crunch",
+      "point_mae_bps": 68.15060715460038,
+      "point_rmse_bps": 123.03435843154028,
+      "point_mae_price": 2.056176511466376,
+      "expected_calibration_error": 0.008666666666666678,
+      "crps_bps": 26.530009039123815,
+      "levels": [
+        {
+          "nominal_coverage": 0.5,
+          "empirical_coverage": 0.4777777777777778,
+          "coverage_gap": -0.0222222222222222,
+          "mean_width_bps": 111.26602568807954,
+          "median_width_bps": 61.302904466227574,
+          "mean_price_width": 3.417525051765188,
+          "winkler_interval_score_bps": 209.9754055046092
+        },
+        {
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.8,
+          "coverage_gap": 0.0,
+          "mean_width_bps": 220.09624437805954,
+          "median_width_bps": 119.76873833401015,
+          "mean_price_width": 6.74477883338723,
+          "winkler_interval_score_bps": 298.1392724708153
+        },
+        {
+          "nominal_coverage": 0.9,
+          "empirical_coverage": 0.8944444444444445,
+          "coverage_gap": -0.005555555555555536,
+          "mean_width_bps": 279.17734077979514,
+          "median_width_bps": 149.7897092793523,
+          "mean_price_width": 8.552353396875755,
+          "winkler_interval_score_bps": 347.2578913193277
+        },
+        {
+          "nominal_coverage": 0.95,
+          "empirical_coverage": 0.9555555555555556,
+          "coverage_gap": 0.005555555555555647,
+          "mean_width_bps": 320.47175097724477,
+          "median_width_bps": 171.7399031543837,
+          "mean_price_width": 9.843645526727894,
+          "winkler_interval_score_bps": 390.716565983846
+        },
+        {
+          "nominal_coverage": 0.99,
+          "empirical_coverage": 1.0,
+          "coverage_gap": 0.010000000000000009,
+          "mean_width_bps": 480.23175981688473,
+          "median_width_bps": 268.8470133275217,
+          "mean_price_width": 14.909442709171936,
+          "winkler_interval_score_bps": 480.23175981688473
+        }
+      ],
+      "stratified_90_coverage": {
+        "tier_1_liquid": 0.8888888888888888,
+        "tier_2_semi_liquid": 0.8793103448275862,
+        "tier_3_illiquid": 0.8888888888888888,
+        "tier_4_distressed_stale": 1.0
+      },
+      "fit_time_ms": 2482.49,
+      "sanitized_audit_flag_count": 1
+    },
+    {
+      "n_samples": 180,
+      "regime_name": "inverted_curve",
+      "point_mae_bps": 36.78256202201525,
+      "point_rmse_bps": 51.973535018575525,
+      "point_mae_price": 1.3484970543469164,
+      "expected_calibration_error": 0.02533333333333334,
+      "crps_bps": 13.952520147996829,
+      "levels": [
+        {
+          "nominal_coverage": 0.5,
+          "empirical_coverage": 0.4388888888888889,
+          "coverage_gap": -0.061111111111111116,
+          "mean_width_bps": 64.22396233846082,
+          "median_width_bps": 48.14731857334601,
+          "mean_price_width": 2.3127705161310157,
+          "winkler_interval_score_bps": 110.37600151852114
+        },
+        {
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.8111111111111111,
+          "coverage_gap": 0.011111111111111072,
+          "mean_width_bps": 127.10565531748475,
+          "median_width_bps": 89.3338897922513,
+          "mean_price_width": 4.554359756242999,
+          "winkler_interval_score_bps": 149.97095907823228
+        },
+        {
+          "nominal_coverage": 0.9,
+          "empirical_coverage": 0.9222222222222223,
+          "coverage_gap": 0.022222222222222254,
+          "mean_width_bps": 161.72322421331987,
+          "median_width_bps": 111.48845399973482,
+          "mean_price_width": 5.7879163245081635,
+          "winkler_interval_score_bps": 180.61341065886043
+        },
+        {
+          "nominal_coverage": 0.95,
+          "empirical_coverage": 0.9777777777777777,
+          "coverage_gap": 0.02777777777777779,
+          "mean_width_bps": 206.77804885675067,
+          "median_width_bps": 148.27608798293164,
+          "mean_price_width": 7.413483621601139,
+          "winkler_interval_score_bps": 214.7882892438546
+        },
+        {
+          "nominal_coverage": 0.99,
+          "empirical_coverage": 0.9944444444444445,
+          "coverage_gap": 0.004444444444444473,
+          "mean_width_bps": 270.630412554291,
+          "median_width_bps": 192.65531296473804,
+          "mean_price_width": 9.710209357183894,
+          "winkler_interval_score_bps": 271.2211502964079
+        }
+      ],
+      "stratified_90_coverage": {
+        "tier_1_liquid": 0.9285714285714286,
+        "tier_2_semi_liquid": 0.9230769230769231,
+        "tier_3_illiquid": 0.8909090909090909,
+        "tier_4_distressed_stale": 1.0
+      },
+      "fit_time_ms": 2609.45,
+      "sanitized_audit_flag_count": 0
+    },
+    {
+      "n_samples": 180,
+      "regime_name": "liquidity_freeze",
+      "point_mae_bps": 56.1984918804699,
+      "point_rmse_bps": 82.95479369244944,
+      "point_mae_price": 1.8890997637970672,
+      "expected_calibration_error": 0.0208888888888889,
+      "crps_bps": 21.932934389425487,
+      "levels": [
+        {
+          "nominal_coverage": 0.5,
+          "empirical_coverage": 0.4888888888888889,
+          "coverage_gap": -0.011111111111111127,
+          "mean_width_bps": 105.59315375887446,
+          "median_width_bps": 71.29279021560768,
+          "mean_price_width": 3.579084355833616,
+          "winkler_interval_score_bps": 175.3169977875405
+        },
+        {
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.7944444444444444,
+          "coverage_gap": -0.005555555555555647,
+          "mean_width_bps": 193.2787281241335,
+          "median_width_bps": 134.18683135896384,
+          "mean_price_width": 6.589917923827604,
+          "winkler_interval_score_bps": 232.46822545935487
+        },
+        {
+          "nominal_coverage": 0.9,
+          "empirical_coverage": 0.95,
+          "coverage_gap": 0.04999999999999993,
+          "mean_width_bps": 266.4440083548723,
+          "median_width_bps": 179.15727990487676,
+          "mean_price_width": 9.075633660627414,
+          "winkler_interval_score_bps": 281.51572804674964
+        },
+        {
+          "nominal_coverage": 0.95,
+          "empirical_coverage": 0.9833333333333333,
+          "coverage_gap": 0.033333333333333326,
+          "mean_width_bps": 356.8970399861995,
+          "median_width_bps": 224.58974820374772,
+          "mean_price_width": 12.115468175547779,
+          "winkler_interval_score_bps": 365.44612206829737
+        },
+        {
+          "nominal_coverage": 0.99,
+          "empirical_coverage": 0.9944444444444445,
+          "coverage_gap": 0.004444444444444473,
+          "mean_width_bps": 423.6752219389216,
+          "median_width_bps": 262.84758801231123,
+          "mean_price_width": 14.464638830379064,
+          "winkler_interval_score_bps": 448.77635094793834
+        }
+      ],
+      "stratified_90_coverage": {
+        "tier_1_liquid": 0.9736842105263158,
+        "tier_3_illiquid": 0.936,
+        "tier_4_distressed_stale": 1.0
+      },
+      "fit_time_ms": 2487.84,
+      "sanitized_audit_flag_count": 0
+    },
+    {
+      "n_samples": 180,
+      "regime_name": "adversarial_poisoned_12pct",
+      "point_mae_bps": 48.10294781494761,
+      "point_rmse_bps": 70.92750613992685,
+      "point_mae_price": 1.8095860598323787,
+      "expected_calibration_error": 0.024222222222222235,
+      "crps_bps": 19.832092087406423,
+      "levels": [
+        {
+          "nominal_coverage": 0.5,
+          "empirical_coverage": 0.4722222222222222,
+          "coverage_gap": -0.02777777777777779,
+          "mean_width_bps": 80.19400701813187,
+          "median_width_bps": 51.399652934947156,
+          "mean_price_width": 3.0173918036059173,
+          "winkler_interval_score_bps": 150.51412153568864
+        },
+        {
+          "nominal_coverage": 0.8,
+          "empirical_coverage": 0.7611111111111111,
+          "coverage_gap": -0.03888888888888897,
+          "mean_width_bps": 148.02496070362506,
+          "median_width_bps": 99.66772143366819,
+          "mean_price_width": 5.590862380222513,
+          "winkler_interval_score_bps": 214.185970393797
+        },
+        {
+          "nominal_coverage": 0.9,
+          "empirical_coverage": 0.8666666666666667,
+          "coverage_gap": -0.033333333333333326,
+          "mean_width_bps": 179.70140341162033,
+          "median_width_bps": 118.68711684865029,
+          "mean_price_width": 6.787674883533888,
+          "winkler_interval_score_bps": 250.5570457676065
+        },
+        {
+          "nominal_coverage": 0.95,
+          "empirical_coverage": 0.9333333333333333,
+          "coverage_gap": -0.016666666666666607,
+          "mean_width_bps": 225.54556215522723,
+          "median_width_bps": 150.85640925330264,
+          "mean_price_width": 8.535053560933099,
+          "winkler_interval_score_bps": 270.3988939241128
+        },
+        {
+          "nominal_coverage": 0.99,
+          "empirical_coverage": 0.9944444444444445,
+          "coverage_gap": 0.004444444444444473,
+          "mean_width_bps": 1295.1781830321672,
+          "median_width_bps": 1540.1931002196316,
+          "mean_price_width": 54.92065939911034,
+          "winkler_interval_score_bps": 1338.0161026953017
+        }
+      ],
+      "stratified_90_coverage": {
+        "tier_1_liquid": 0.85,
+        "tier_2_semi_liquid": 0.9,
+        "tier_3_illiquid": 0.8421052631578947,
+        "tier_4_distressed_stale": 0.9285714285714286
+      },
+      "fit_time_ms": 2662.14,
+      "sanitized_audit_flag_count": 31
+    }
+  ]
+}
