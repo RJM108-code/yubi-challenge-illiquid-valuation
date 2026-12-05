@@ -2,7 +2,7 @@
 **Candidate Name:** Raj Maddheshiya  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10026  
 **GitHub Repository Link:** https://github.com/RJM108-code/yubi-challenge-illiquid-valuation
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Target Commit Hash:** 77596196e544c04403c8a73e86adda8d63018d00  
 
 ---
 
